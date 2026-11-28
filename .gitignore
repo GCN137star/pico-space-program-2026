@@ -1,0 +1,26 @@
+# Build outputs
+build/
+app/*/build/
+*/build/
+.gradle/
+*.apk
+*.aab
+*.dex
+*.class
+*.jar
+!gradle/wrapper/gradle-wrapper.jar
+
+# Local machine config
+local.properties
+*.iml
+.idea/
+.gradle-cache/
+
+# Logs
+*.log
+日志/*.log
+
+# OS junk
+.DS_Store
+Thumbs.db
+desktop.ini
